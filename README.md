@@ -1,32 +1,11 @@
-Directory for my projects hosted on https://mahziyar110.github.io/
+Personal portfolio and directory for projects hosted at [mahziyar110.github.io](https://mahziyar110.github.io/).
 
-# Projects:
+## Latest Works
 
-## Responsive CV
-
-- Transformed my CV from a document to a responsive webpage
-
-## Calculator
-
-- A simple calculator app
-- Features:
-  - All four arithmetic operations
-  - Handling decimal, AC (All Clear) and CE (Clear Entry)
-
-## Hostel Allocation
-
-- React assignment from Newton School
-- Features:
-  - Firebase authentication
-  - Multiple pages (conditional rendering)
-  - Local storage to remember the room booked
-- https://github.com/mahziyar110/Hostel_Allocation_Assignment
-
-## Todoist clone
-
-- Todoist clone using React
-- Features:
-  - Header, sidebar and main content area
-  - Add Task corresponding to a date
-  - See all tasks, today's tasks and next 7 days' tasks using different tabs
-- https://github.com/mahziyar110/todoist-clone
+| Project                                                                                                                                                       | Description                                                                                                                                                                                                                             |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [![IMDb Movie Search](public/images/work/imdb_movie_search.png)](https://chromewebstore.google.com/detail/imdb-movie-search/egabglmdedhdebfhabfphfkibcaceknn) | **[IMDb Movie Search](https://chromewebstore.google.com/detail/imdb-movie-search/egabglmdedhdebfhabfphfkibcaceknn)**<br>Chrome extension for instantly searching IMDb and viewing detailed movie information directly from any webpage. |
+| [![JumlAI](public/images/work/jumlai.png)](https://mahziyar110.github.io/jumlAI/)                                                                             | **[JumlAI](https://mahziyar110.github.io/jumlAI/)**<br>Privacy-first offline AI translation app that runs entirely in the browser with downloadable, cached language models.                                                            |
+| [![Noted.](public/images/work/noted.png)](https://mahziyar110.github.io/noted/)                                                                               | **[Noted.](https://mahziyar110.github.io/noted/)**<br>Cloud-synced notes and task management app with AI-assisted note generation, editing, and secure authentication.                                                                  |
+| [![Global News](public/images/work/global_news.png)](https://mahziyar110.github.io/global-news/)                                                              | **[Global News](https://mahziyar110.github.io/global-news/)**<br>News aggregation platform featuring a React frontend and a caching Node.js backend.                                                                                    |
+| [![Secret Letters](public/images/work/secret_letters.png)](https://mahziyar110.github.io/secret-letters/)                                                     | **[Secret Letters](https://mahziyar110.github.io/secret-letters/)**<br>Encrypt and decrypt messages using secret-key or randomly generated letter mappings.                                                                             |
